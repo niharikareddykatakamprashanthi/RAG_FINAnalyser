@@ -15,8 +15,5 @@ wheels/
 # OS
 .DS_Store
 
-# Claude Code config
-.claude/
-
 # Python version manager
 .python-version
