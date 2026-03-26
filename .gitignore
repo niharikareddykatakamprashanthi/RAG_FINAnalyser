@@ -1,0 +1,22 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# API Keys
+.env
+
+# OS
+.DS_Store
+
+# Claude Code config
+.claude/
+
+# Python version manager
+.python-version

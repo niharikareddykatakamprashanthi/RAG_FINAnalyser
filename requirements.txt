@@ -1,0 +1,52 @@
+ipykernel
+nest-asyncio
+
+# RAG Framework
+langchain==0.3.25
+langchain-community==0.3.24
+langchain-openai==0.3.16
+langchain-text-splitters==0.3.8
+langchain-core==0.3.59
+langchain-neo4j
+neo4j
+langchain-experimental
+
+# Agentic RAG
+phidata
+agno
+typer
+rich
+
+# Vector Store
+chromadb
+numpy<2
+pinecone
+pinecone-text
+langchain-huggingface
+
+# Retrieval
+pypdf
+pdfplumber
+rank-bm25
+unstructured[pdf]
+transformers
+torch
+
+# Plotting
+matplotlib
+seaborn
+
+# Dataset Conversion to any form
+pandas
+
+# Utilities
+python-dotenv
+sentence-transformers
+
+# Live progress bar
+tqdm
+
+# Datasets
+ragas==0.1.10
+datasets
+bert-score
